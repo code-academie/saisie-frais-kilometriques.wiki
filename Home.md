@@ -6,6 +6,8 @@
 
 * Commencer à lire la doc sur le layout : [https://getbootstrap.com/docs/4.0/layout/overview/](https://getbootstrap.com/docs/4.0/layout/overview/)
 
+Exemple de placeholder pour images : [https://designshack.net/articles/software/placeholder-image/](https://designshack.net/articles/software/placeholder-image/)
+
 ## Next Step
 
 
