@@ -10,7 +10,7 @@ Exemple de placeholder pour images : [https://designshack.net/articles/software/
 
 ## Next Step
 
-
+* Faire un titre en utilisant une font spécifique
 * Une partie avec image et un bouton s'inscrire: Thierry
 * Un partie découpée en 3 avec les fonctionnalités : Saisir mes trajets: Bertrand
 * Liste des avis en 3 block : Philippes
