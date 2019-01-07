@@ -16,3 +16,8 @@ Exemple de placeholder pour images : [https://designshack.net/articles/software/
 * Liste des avis en 3 block : Philippes
 
 Doc Boostrap : [https://getbootstrap.com/docs/4.0/getting-started/introduction/](https://getbootstrap.com/docs/4.0/getting-started/introduction/)
+
+
+## Outils
+* [https://creately.com](https://creately.com) pour Wireframes & UI Mockups
+* [https://fr.lipsum.com/](https://fr.lipsum.com/) pour générer du contenu
