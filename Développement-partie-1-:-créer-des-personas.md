@@ -7,4 +7,4 @@ Logiciel utilisé : https://personagenerator.com/
 
 Créer trois personnas pour représenter ces profils.
 
-Pensez à conserver les personnas en copiant les liens. 
+Pensez à conserver les personnas en copiant les liens.
